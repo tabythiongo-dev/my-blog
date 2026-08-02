@@ -21,3 +21,4 @@ App
 - **ArticleList** — renders a list of `Article` components inside a `<main>` element, one for each post passed down (`posts` prop)
 - **Article** — displays a single post's title, date, and preview text inside an `<article>` element (`title`, `date`, `preview` props)
 
+![Blog homepage](./screenshots/blog-preview.png)![Blog homepage](./screenshots/blog-preview.png)
